@@ -1,0 +1,1001 @@
+"Ship Mode",Segment,Country,City,State,"Postal Code",Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+"Second Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Bookcases,261.960000,2,0.000000,41.913600
+"Second Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Chairs,731.940000,3,0.000000,219.582000
+"Second Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Labels,14.620000,2,0.000000,6.871400
+"Standard Class",Consumer,"United States","Fort Lauderdale",Florida,33311,South,Furniture,Tables,957.577500,5,0.450000,-383.031000
+"Standard Class",Consumer,"United States","Fort Lauderdale",Florida,33311,South,"Office Supplies",Storage,22.368000,2,0.200000,2.516400
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Furnishings,48.860000,7,0.000000,14.169400
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Art,7.280000,4,0.000000,1.965600
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,907.152000,6,0.200000,90.715200
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Binders,18.504000,3,0.200000,5.782500
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Appliances,114.900000,5,0.000000,34.470000
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Tables,1706.184000,9,0.200000,85.309200
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,911.424000,4,0.200000,68.356800
+"Standard Class",Consumer,"United States",Concord,"North Carolina",28027,South,"Office Supplies",Paper,15.552000,3,0.200000,5.443200
+"Standard Class",Consumer,"United States",Seattle,Washington,98103,West,"Office Supplies",Binders,407.976000,3,0.200000,132.592200
+"Standard Class","Home Office","United States","Fort Worth",Texas,76106,Central,"Office Supplies",Appliances,68.810000,5,0.800000,-123.858000
+"Standard Class","Home Office","United States","Fort Worth",Texas,76106,Central,"Office Supplies",Binders,2.544000,3,0.800000,-3.816000
+"Standard Class",Consumer,"United States",Madison,Wisconsin,53711,Central,"Office Supplies",Storage,665.880000,6,0.000000,13.317600
+"Second Class",Consumer,"United States","West Jordan",Utah,84084,West,"Office Supplies",Storage,55.500000,2,0.000000,9.990000
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Art,8.560000,2,0.000000,2.482400
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,Technology,Phones,213.480000,3,0.200000,16.011000
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,22.720000,4,0.200000,7.384000
+"Standard Class",Corporate,"United States",Fremont,Nebraska,68025,Central,"Office Supplies",Art,19.460000,7,0.000000,5.059600
+"Standard Class",Corporate,"United States",Fremont,Nebraska,68025,Central,"Office Supplies",Appliances,60.340000,7,0.000000,15.688400
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Chairs,71.372000,2,0.300000,-1.019600
+"Standard Class",Consumer,"United States",Orem,Utah,84057,West,Furniture,Tables,1044.630000,3,0.000000,240.264900
+"Second Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Binders,11.648000,2,0.200000,4.222400
+"Second Class",Consumer,"United States","Los Angeles",California,90049,West,Technology,Accessories,90.570000,3,0.000000,11.774100
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Bookcases,3083.430000,7,0.500000,-1665.052200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,9.618000,2,0.700000,-7.053200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,124.200000,3,0.200000,15.525000
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Envelopes,3.264000,2,0.200000,1.101600
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,86.304000,6,0.200000,9.709200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,6.858000,6,0.700000,-5.715000
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,15.760000,2,0.200000,3.546000
+"Second Class","Home Office","United States",Houston,Texas,77095,Central,"Office Supplies",Paper,29.472000,3,0.200000,9.946800
+"First Class",Corporate,"United States",Richardson,Texas,75080,Central,Technology,Phones,1097.544000,7,0.200000,123.473700
+"First Class",Corporate,"United States",Richardson,Texas,75080,Central,Furniture,Furnishings,190.920000,5,0.600000,-147.963000
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,"Office Supplies",Envelopes,113.328000,9,0.200000,35.415000
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Bookcases,532.399200,3,0.320000,-46.976400
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Chairs,212.058000,3,0.300000,-15.147000
+"Standard Class","Home Office","United States",Houston,Texas,77041,Central,Technology,Phones,371.168000,4,0.200000,41.756400
+"Standard Class",Corporate,"United States",Naperville,Illinois,60540,Central,Technology,Phones,147.168000,4,0.200000,16.556400
+"Standard Class",Corporate,"United States","Los Angeles",California,90049,West,"Office Supplies",Storage,77.880000,2,0.000000,3.894000
+"Standard Class",Corporate,"United States",Melbourne,Florida,32935,South,"Office Supplies",Storage,95.616000,2,0.200000,9.561600
+"First Class",Corporate,"United States",Eagan,Minnesota,55122,Central,Technology,Accessories,45.980000,2,0.000000,19.771400
+"First Class",Corporate,"United States",Eagan,Minnesota,55122,Central,"Office Supplies",Binders,17.460000,2,0.000000,8.206200
+"Second Class",Consumer,"United States",Westland,Michigan,48185,Central,"Office Supplies",Storage,211.960000,4,0.000000,8.478400
+"Standard Class",Consumer,"United States",Dover,Delaware,19901,East,Technology,Accessories,45.000000,3,0.000000,4.950000
+"Standard Class",Consumer,"United States",Dover,Delaware,19901,East,Technology,Phones,21.800000,2,0.000000,6.104000
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,"Office Supplies",Binders,38.220000,6,0.000000,17.963400
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,"Office Supplies",Labels,75.180000,6,0.000000,35.334600
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,Furniture,Furnishings,6.160000,2,0.000000,2.956800
+"Standard Class",Consumer,"United States","New Albany",Indiana,47150,Central,Furniture,Chairs,89.990000,1,0.000000,17.098100
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Fasteners,15.260000,7,0.000000,6.256600
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,Technology,Phones,1029.950000,5,0.000000,298.685500
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Storage,208.560000,6,0.000000,52.140000
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Paper,32.400000,5,0.000000,15.552000
+"First Class",Consumer,"United States",Troy,"New York",12180,East,Furniture,Chairs,319.410000,5,0.100000,7.098000
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Paper,14.560000,2,0.000000,6.988800
+"First Class",Consumer,"United States",Troy,"New York",12180,East,Technology,Accessories,30.000000,2,0.000000,3.300000
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Binders,48.480000,4,0.200000,16.362000
+"First Class",Consumer,"United States",Troy,"New York",12180,East,"Office Supplies",Art,1.680000,1,0.000000,0.840000
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Technology,Accessories,13.980000,2,0.000000,6.151200
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Binders,25.824000,6,0.200000,9.361200
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,146.730000,3,0.000000,68.963100
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Furnishings,79.760000,4,0.000000,22.332800
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,Furniture,Chairs,213.115000,5,0.300000,-15.222500
+"Standard Class",Corporate,"United States",Gilbert,Arizona,85234,West,"Office Supplies",Art,1113.024000,8,0.200000,111.302400
+"Standard Class",Corporate,"United States",Gilbert,Arizona,85234,West,Technology,Phones,167.968000,4,0.200000,62.988000
+"First Class",Consumer,"United States",Springfield,Virginia,22153,South,"Office Supplies",Paper,75.880000,2,0.000000,35.663600
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,4.616000,1,0.200000,1.731000
+"Second Class",Consumer,"United States",Jackson,Michigan,49201,Central,"Office Supplies",Paper,19.050000,3,0.000000,8.763000
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Chairs,831.936000,8,0.200000,-114.391200
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Furnishings,97.040000,2,0.200000,1.213000
+"Standard Class",Consumer,"United States",Memphis,Tennessee,38109,South,"Office Supplies",Storage,72.784000,1,0.200000,-18.196000
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,1.248000,3,0.800000,-1.934400
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,Furniture,Furnishings,9.708000,3,0.600000,-5.824800
+"First Class",Corporate,"United States",Houston,Texas,77041,Central,"Office Supplies",Storage,27.240000,3,0.200000,2.724000
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,Furniture,Furnishings,19.300000,5,0.600000,-14.475000
+"First Class",Corporate,"United States",Decatur,Alabama,35601,South,"Office Supplies",Appliances,208.160000,1,0.000000,56.203200
+"First Class",Corporate,"United States",Decatur,Alabama,35601,South,"Office Supplies",Binders,16.740000,3,0.000000,8.035200
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Art,14.900000,5,0.000000,4.172000
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Storage,21.390000,1,0.000000,6.203100
+"Standard Class",Corporate,"United States",Durham,"North Carolina",27707,South,"Office Supplies",Envelopes,200.984000,7,0.200000,62.807500
+"First Class","Home Office","United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,230.376000,3,0.200000,-48.954900
+"Second Class",Consumer,"United States",Columbia,"South Carolina",29203,South,Furniture,Chairs,301.960000,2,0.000000,33.215600
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,Technology,Accessories,19.990000,1,0.000000,6.796600
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Labels,6.160000,2,0.000000,2.956800
+"Second Class","Home Office","United States",Houston,Texas,77095,Central,"Office Supplies",Storage,158.368000,7,0.200000,13.857200
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Art,20.100000,3,0.000000,6.633000
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,Technology,Phones,73.584000,2,0.200000,8.278200
+"Standard Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Paper,6.480000,1,0.000000,3.110400
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,Furniture,Furnishings,53.340000,3,0.000000,16.535400
+"Second Class",Consumer,"United States",Minneapolis,Minnesota,55407,Central,"Office Supplies",Binders,32.960000,2,0.000000,16.150400
+"Standard Class","Home Office","United States",Portland,Oregon,97206,West,"Office Supplies",Binders,5.682000,1,0.700000,-3.788000
+"Second Class","Home Office","United States","New York City","New York",10009,East,Furniture,Furnishings,96.530000,7,0.000000,40.542600
+"First Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,51.312000,3,0.200000,17.959200
+"Standard Class",Corporate,"United States","Saint Paul",Minnesota,55106,Central,"Office Supplies",Appliances,77.880000,6,0.000000,22.585200
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,"Office Supplies",Paper,64.624000,7,0.200000,22.618400
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,Technology,Accessories,95.976000,3,0.200000,-10.797300
+"Standard Class","Home Office","United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,1.788000,3,0.800000,-3.039600
+"Second Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Paper,23.920000,4,0.000000,11.720800
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Accessories,238.896000,6,0.200000,-26.875800
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,Furniture,Furnishings,102.360000,3,0.200000,-3.838500
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Binders,36.882000,3,0.700000,-25.817400
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,Technology,Accessories,74.112000,8,0.200000,17.601600
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,Technology,Phones,27.992000,1,0.200000,2.099400
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Art,3.304000,1,0.200000,1.073800
+"Standard Class","Home Office","United States","Orland Park",Illinois,60462,Central,Technology,Accessories,339.960000,5,0.200000,67.992000
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Furniture,Furnishings,41.960000,2,0.000000,10.909600
+"Standard Class",Consumer,"United States",Urbandale,Iowa,50322,Central,"Office Supplies",Art,75.960000,2,0.000000,22.788000
+"Standard Class",Consumer,"United States",Urbandale,Iowa,50322,Central,"Office Supplies",Binders,27.240000,6,0.000000,13.347600
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,40.096000,14,0.200000,14.534800
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,4.720000,2,0.200000,1.652000
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Paper,23.976000,3,0.200000,7.492500
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,130.464000,6,0.200000,44.031600
+"Standard Class",Consumer,"United States",Seattle,Washington,98103,West,Furniture,Tables,787.530000,3,0.000000,165.381300
+"Standard Class",Corporate,"United States",Bristol,Tennessee,37620,South,"Office Supplies",Binders,157.794000,1,0.700000,-115.715600
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,Furniture,Furnishings,47.040000,3,0.000000,18.345600
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Binders,30.840000,4,0.000000,13.878000
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Storage,226.560000,6,0.000000,63.436800
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,"Office Supplies",Envelopes,115.020000,9,0.000000,51.759000
+"First Class",Consumer,"United States",Wilmington,Delaware,19805,East,Technology,Phones,68.040000,7,0.000000,19.731600
+"Second Class","Home Office","United States",Houston,Texas,77041,Central,Furniture,Chairs,600.558000,3,0.300000,-8.579400
+"Standard Class",Consumer,"United States",Bloomington,Illinois,61701,Central,Furniture,Tables,617.700000,6,0.500000,-407.682000
+"Standard Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,2.388000,2,0.700000,-1.830800
+"Standard Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Storage,243.992000,7,0.200000,30.499000
+"Second Class","Home Office","United States","Los Angeles",California,90004,West,Furniture,Chairs,81.424000,2,0.200000,-9.160200
+"Second Class","Home Office","United States","Los Angeles",California,90004,West,Furniture,Furnishings,238.560000,3,0.000000,26.241600
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,Technology,Phones,59.970000,5,0.400000,-11.994000
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,"Office Supplies",Paper,78.304000,2,0.200000,29.364000
+"First Class",Corporate,"United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,21.456000,9,0.200000,6.973200
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Paper,20.040000,3,0.000000,9.619200
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Paper,35.440000,1,0.000000,16.656800
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Art,11.520000,4,0.000000,3.456000
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Fasteners,4.020000,2,0.000000,1.969800
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Binders,76.176000,3,0.200000,26.661600
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,"Office Supplies",Supplies,65.880000,6,0.000000,18.446400
+"Standard Class",Consumer,"United States",Roseville,California,95661,West,Furniture,Furnishings,43.120000,14,0.000000,20.697600
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,82.800000,2,0.200000,10.350000
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Art,8.820000,3,0.000000,2.381400
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Envelopes,10.860000,3,0.000000,5.104200
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,143.700000,3,0.000000,68.976000
+"Standard Class",Consumer,"United States",Independence,Missouri,64055,Central,"Office Supplies",Appliances,839.430000,3,0.000000,218.251800
+"Standard Class",Consumer,"United States",Pasadena,California,91104,West,"Office Supplies",Storage,671.930000,7,0.000000,20.157900
+"Standard Class","Home Office","United States",Newark,Ohio,43055,East,Furniture,Furnishings,93.888000,4,0.200000,12.909600
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Technology,Phones,384.450000,11,0.000000,103.801500
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Technology,Phones,149.970000,3,0.000000,5.998800
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,Furniture,Chairs,1951.840000,8,0.000000,585.552000
+"Standard Class",Corporate,"United States",Franklin,Wisconsin,53132,Central,"Office Supplies",Binders,171.550000,5,0.000000,80.628500
+"First Class","Home Office","United States",Scottsdale,Arizona,85254,West,"Office Supplies",Appliances,157.920000,5,0.200000,17.766000
+"First Class","Home Office","United States",Scottsdale,Arizona,85254,West,Technology,Phones,203.184000,2,0.200000,15.238800
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Paper,58.380000,7,0.000000,26.271000
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Paper,105.520000,4,0.000000,48.539200
+"First Class",Corporate,"United States","San Jose",California,95123,West,"Office Supplies",Storage,80.880000,6,0.000000,21.028800
+"Standard Class","Home Office","United States",Seattle,Washington,98105,West,"Office Supplies",Art,6.630000,3,0.000000,1.790100
+"Second Class",Consumer,"United States",Seattle,Washington,98115,West,Furniture,Chairs,457.568000,2,0.200000,51.476400
+"Standard Class",Consumer,"United States",Edmond,Oklahoma,73034,Central,"Office Supplies",Labels,14.620000,2,0.000000,6.871400
+"Standard Class",Consumer,"United States",Edmond,Oklahoma,73034,Central,Technology,Phones,944.930000,7,0.000000,236.232500
+"First Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Paper,5.980000,1,0.000000,2.691000
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Accessories,54.384000,2,0.200000,1.359600
+"Standard Class",Consumer,"United States",Carlsbad,"New Mexico",88220,West,"Office Supplies",Envelopes,28.400000,5,0.000000,13.348000
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Binders,27.680000,2,0.200000,9.688000
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,9.936000,3,0.200000,2.732400
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Technology,Machines,8159.952000,8,0.400000,-1359.992000
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Storage,275.928000,3,0.200000,-58.634700
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Furniture,Chairs,1740.060000,9,0.300000,-24.858000
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,32.064000,6,0.200000,6.813600
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Appliances,177.980000,5,0.800000,-453.849000
+"Standard Class",Consumer,"United States","San Antonio",Texas,78207,Central,Technology,Phones,143.976000,3,0.200000,8.998500
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,20.940000,3,0.000000,9.841800
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,110.960000,2,0.000000,53.260800
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Chairs,340.144000,7,0.200000,21.259000
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Appliances,52.448000,2,0.800000,-131.120000
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Labels,20.160000,4,0.200000,6.552000
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Appliances,97.264000,4,0.800000,-243.160000
+"Second Class",Consumer,"United States",Newark,Ohio,43055,East,Furniture,Chairs,396.802000,7,0.300000,-11.337200
+"Second Class",Consumer,"United States",Newark,Ohio,43055,East,"Office Supplies",Supplies,15.880000,5,0.200000,-3.771500
+"Standard Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Art,3.280000,1,0.000000,1.410400
+"Second Class",Corporate,"United States",Decatur,Illinois,62521,Central,"Office Supplies",Storage,24.816000,2,0.200000,1.861200
+"Second Class",Corporate,"United States",Decatur,Illinois,62521,Central,Technology,Accessories,408.744000,7,0.200000,76.639500
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Phones,503.960000,4,0.000000,131.029600
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Phones,149.950000,5,0.000000,41.986000
+"Second Class","Home Office","United States",Monroe,Louisiana,71203,South,Technology,Accessories,29.000000,2,0.000000,7.250000
+"Standard Class",Consumer,"United States",Fairfield,Connecticut,6824,East,"Office Supplies",Binders,7.160000,2,0.000000,3.436800
+"Standard Class","Home Office","United States","Los Angeles",California,90032,West,Technology,Accessories,176.800000,8,0.000000,22.984000
+"Standard Class",Corporate,"United States","Grand Prairie",Texas,75051,Central,"Office Supplies",Storage,37.224000,3,0.200000,3.722400
+"Standard Class",Corporate,"United States","Grand Prairie",Texas,75051,Central,"Office Supplies",Paper,20.016000,3,0.200000,6.255000
+"First Class","Home Office","United States","New York City","New York",10035,East,Furniture,Bookcases,899.136000,4,0.200000,112.392000
+"First Class","Home Office","United States","New York City","New York",10035,East,Technology,Phones,71.760000,6,0.000000,20.092800
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,51.840000,8,0.000000,24.883200
+"First Class","Home Office","United States","New York City","New York",10035,East,Furniture,Bookcases,626.352000,3,0.200000,46.976400
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Art,19.900000,5,0.000000,6.567000
+"Standard Class",Corporate,"United States",Redlands,California,92374,West,"Office Supplies",Envelopes,14.280000,7,0.000000,6.711600
+"Standard Class",Consumer,"United States",Hamilton,Ohio,45011,East,"Office Supplies",Art,7.408000,2,0.200000,1.203800
+"Standard Class",Consumer,"United States",Hamilton,Ohio,45011,East,"Office Supplies",Art,6.048000,3,0.200000,1.587600
+"Standard Class","Home Office","United States",Westfield,"New Jersey",7090,East,"Office Supplies",Storage,46.260000,3,0.000000,12.027600
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,2.946000,2,0.700000,-2.258600
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,16.056000,3,0.200000,5.820300
+"Standard Class",Consumer,"United States",Akron,Ohio,44312,East,"Office Supplies",Paper,21.744000,3,0.200000,6.795000
+"First Class",Consumer,"United States",Denver,Colorado,80219,West,Furniture,Tables,218.750000,2,0.500000,-161.875000
+"First Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Appliances,2.600000,1,0.200000,0.292500
+"Second Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Appliances,66.284000,2,0.800000,-178.966800
+"Standard Class",Corporate,"United States",Franklin,Tennessee,37064,South,Furniture,Furnishings,35.168000,7,0.200000,9.671200
+"Standard Class",Consumer,"United States",Whittier,California,90604,West,Technology,Phones,444.768000,4,0.200000,44.476800
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Storage,83.920000,4,0.000000,5.874400
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,Technology,Phones,131.980000,2,0.000000,35.634600
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Binders,15.920000,4,0.000000,7.482400
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Fasteners,52.290000,9,0.000000,16.209900
+"Standard Class",Consumer,"United States",Saginaw,Michigan,48601,Central,"Office Supplies",Storage,91.990000,1,0.000000,3.679600
+"Second Class",Corporate,"United States",Dallas,Texas,75220,Central,Technology,Accessories,20.800000,2,0.200000,6.500000
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,"Office Supplies",Labels,23.680000,2,0.200000,8.880000
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Furniture,Bookcases,452.450000,5,0.500000,-244.323000
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Phones,62.982000,3,0.400000,-14.695800
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Machines,1188.000000,9,0.700000,-950.400000
+"Standard Class",Corporate,"United States",Medina,Ohio,44256,East,Technology,Accessories,89.584000,2,0.200000,4.479200
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Storage,93.060000,6,0.000000,26.056800
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,302.376000,3,0.200000,22.678200
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Fasteners,5.584000,2,0.200000,1.814800
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Paper,22.704000,6,0.200000,8.230200
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Binders,19.776000,4,0.700000,-13.843200
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,Furniture,Furnishings,72.704000,4,0.200000,19.084800
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,Technology,Machines,479.988000,4,0.700000,-383.990400
+"First Class",Consumer,"United States",Dublin,Ohio,43017,East,"Office Supplies",Art,27.168000,2,0.200000,2.716800
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Art,2.200000,1,0.000000,0.968000
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,Furniture,Tables,622.450000,5,0.000000,136.939000
+"Standard Class",Corporate,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,21.980000,1,0.000000,0.219800
+"Standard Class",Consumer,"United States",Columbia,Tennessee,38401,South,Furniture,Chairs,161.568000,2,0.200000,-28.274400
+"Standard Class",Consumer,"United States",Columbia,Tennessee,38401,South,Furniture,Chairs,389.696000,8,0.200000,43.840800
+"Standard Class",Corporate,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Binders,18.648000,7,0.700000,-12.432000
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Tables,233.860000,2,0.450000,-102.048000
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Tables,620.614500,3,0.450000,-248.245800
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,"Office Supplies",Binders,5.328000,2,0.700000,-3.552000
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Furniture,Furnishings,258.072000,3,0.200000,0.000000
+"Standard Class","Home Office","United States",Tampa,Florida,33614,South,Technology,Accessories,617.976000,3,0.200000,-7.724700
+"Standard Class",Corporate,"United States","Santa Clara",California,95051,West,"Office Supplies",Paper,10.560000,2,0.000000,4.752000
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Paper,25.920000,5,0.200000,9.396000
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,419.680000,5,0.600000,-356.728000
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,11.688000,3,0.600000,-4.675200
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,31.984000,2,0.200000,11.194400
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Tables,177.225000,5,0.500000,-120.513000
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,4.044000,3,0.600000,-2.830800
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Art,7.408000,2,0.200000,1.203800
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,Furniture,Chairs,2001.860000,7,0.000000,580.539400
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Storage,166.720000,2,0.000000,41.680000
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Paper,47.880000,6,0.000000,23.940000
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Appliances,1503.250000,5,0.000000,496.072500
+"Second Class","Home Office","United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Paper,25.920000,4,0.000000,12.441600
+"Second Class",Consumer,"United States","San Francisco",California,94109,West,Furniture,Chairs,321.568000,2,0.200000,28.137200
+"Standard Class",Consumer,"United States","San Diego",California,92037,West,"Office Supplies",Paper,7.610000,1,0.000000,3.576700
+"Standard Class",Consumer,"United States","San Diego",California,92037,West,Technology,Accessories,3347.370000,13,0.000000,636.000300
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,80.580000,6,0.000000,22.562400
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Envelopes,361.920000,4,0.000000,162.864000
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,Furniture,Furnishings,12.132000,9,0.600000,-8.492400
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,82.368000,2,0.200000,-19.562400
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,"Office Supplies",Storage,53.920000,5,0.200000,4.044000
+"Standard Class",Corporate,"United States",Chicago,Illinois,60623,Central,Technology,Phones,647.904000,6,0.200000,56.691600
+"Second Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,20.370000,3,0.000000,6.925800
+"Second Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Storage,221.550000,3,0.000000,6.646500
+"Second Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,17.520000,5,0.200000,6.132000
+"Standard Class",Corporate,"United States",Pasadena,Texas,77506,Central,"Office Supplies",Appliances,1.624000,2,0.800000,-4.466000
+"Second Class",Corporate,"United States",Houston,Texas,77036,Central,Technology,Machines,3059.982000,3,0.400000,-509.997000
+"Second Class",Corporate,"United States",Houston,Texas,77036,Central,Technology,Machines,2519.958000,7,0.400000,-251.995800
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,328.224000,4,0.200000,28.719600
+"Standard Class",Consumer,"United States",Brentwood,California,94513,West,Technology,Accessories,79.900000,2,0.000000,35.156000
+"Standard Class",Corporate,"United States","Chapel Hill","North Carolina",27514,South,"Office Supplies",Art,14.016000,3,0.200000,4.730400
+"Standard Class",Consumer,"United States",Morristown,"New Jersey",7960,East,"Office Supplies",Fasteners,7.560000,6,0.000000,0.302400
+"Standard Class",Corporate,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Storage,37.208000,1,0.200000,-7.441600
+"Standard Class",Corporate,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Envelopes,57.576000,3,0.200000,21.591000
+"Second Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,725.840000,4,0.000000,210.493600
+"First Class",Consumer,"United States","San Francisco",California,94109,West,Technology,Accessories,209.930000,7,0.000000,92.369200
+"First Class",Consumer,"United States","San Francisco",California,94109,West,Furniture,Furnishings,5.280000,3,0.000000,2.323200
+"First Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,10.920000,3,0.200000,4.095000
+"First Class",Corporate,"United States",Inglewood,California,90301,West,"Office Supplies",Paper,8.820000,2,0.000000,4.057200
+"First Class",Corporate,"United States",Inglewood,California,90301,West,"Office Supplies",Art,5.980000,1,0.000000,1.554800
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,11.648000,2,0.200000,4.076800
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,18.176000,4,0.200000,5.907200
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Storage,59.712000,6,0.200000,5.971200
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Labels,24.840000,3,0.200000,8.694000
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,"Office Supplies",Binders,2.080000,5,0.800000,-3.432000
+"Second Class",Consumer,"United States",Houston,Texas,77070,Central,Technology,Phones,1114.400000,7,0.200000,376.110000
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Tables,1038.840000,5,0.200000,51.942000
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Paper,141.760000,5,0.200000,47.844000
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,Technology,Accessories,239.800000,5,0.200000,47.960000
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Paper,31.104000,6,0.200000,10.886400
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Binders,254.058000,7,0.700000,-169.372000
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Appliances,194.528000,2,0.200000,24.316000
+"Second Class",Corporate,"United States",Tamarac,Florida,33319,South,"Office Supplies",Supplies,961.480000,5,0.200000,-204.314500
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,"Office Supplies",Fasteners,19.096000,7,0.200000,6.683600
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,"Office Supplies",Labels,18.496000,8,0.200000,6.242400
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,Technology,Accessories,255.984000,2,0.200000,54.396600
+"Second Class","Home Office","United States",Columbus,Ohio,43229,East,Furniture,Bookcases,86.970000,3,0.500000,-48.703200
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Furnishings,300.416000,8,0.200000,78.859200
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Chairs,230.352000,3,0.200000,20.155800
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,Furniture,Furnishings,218.352000,3,0.200000,-24.564600
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,"Office Supplies",Binders,78.600000,5,0.700000,-62.880000
+"First Class",Corporate,"United States","Colorado Springs",Colorado,80906,West,"Office Supplies",Fasteners,27.552000,3,0.200000,9.298800
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Paper,32.400000,5,0.000000,15.552000
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Storage,1082.480000,8,0.000000,10.824800
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Paper,56.910000,3,0.000000,27.316800
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,Furniture,Furnishings,77.600000,4,0.000000,38.024000
+"Standard Class",Corporate,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Binders,14.280000,1,0.000000,6.568800
+"Standard Class",Consumer,"United States",Chicago,Illinois,60623,Central,Furniture,Tables,219.075000,3,0.500000,-131.445000
+"Second Class",Corporate,"United States","New York City","New York",10024,East,Furniture,Furnishings,26.800000,2,0.000000,12.864000
+"Standard Class",Corporate,"United States",Taylor,Michigan,48180,Central,"Office Supplies",Art,9.840000,3,0.000000,2.853600
+"Standard Class","Home Office","United States",Lakewood,"New Jersey",8701,East,"Office Supplies",Binders,45.480000,3,0.000000,20.920800
+"Standard Class","Home Office","United States",Lakewood,"New Jersey",8701,East,"Office Supplies",Art,289.200000,6,0.000000,83.868000
+"First Class",Consumer,"United States",Arlington,Virginia,22204,South,"Office Supplies",Art,4.890000,1,0.000000,2.004900
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Furnishings,15.136000,4,0.200000,3.594800
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Chairs,466.768000,2,0.200000,52.511400
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,Furniture,Furnishings,15.232000,1,0.200000,1.713600
+"Second Class",Corporate,"United States",Arvada,Colorado,80004,West,"Office Supplies",Labels,6.264000,3,0.200000,2.035800
+"Standard Class",Corporate,"United States",Hackensack,"New Jersey",7601,East,Furniture,Furnishings,87.540000,3,0.000000,37.642200
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,Technology,Phones,178.384000,2,0.200000,22.298000
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,"Office Supplies",Paper,15.552000,3,0.200000,5.443200
+"First Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Art,99.136000,4,0.200000,8.674400
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Furniture,Chairs,135.882000,1,0.100000,24.156800
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Machines,3991.980000,2,0.000000,1995.990000
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Phones,275.940000,6,0.000000,80.022600
+"Standard Class","Home Office","United States","New York City","New York",10024,East,Technology,Accessories,360.000000,4,0.000000,129.600000
+"Standard Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Storage,43.570000,1,0.000000,13.071000
+"Standard Class",Corporate,"United States","Long Beach",California,90805,West,"Office Supplies",Fasteners,7.160000,2,0.000000,3.580000
+"Standard Class",Corporate,"United States",Hesperia,California,92345,West,"Office Supplies",Binders,251.520000,6,0.200000,81.744000
+"Standard Class",Corporate,"United States",Hesperia,California,92345,West,Technology,Accessories,99.990000,1,0.000000,34.996500
+"Second Class",Corporate,"United States",Murfreesboro,Tennessee,37130,South,Furniture,Furnishings,15.992000,1,0.200000,0.999500
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,290.898000,3,0.400000,-67.876200
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Storage,54.224000,2,0.200000,3.389000
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Furniture,Chairs,786.744000,4,0.300000,-258.501600
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Labels,100.240000,10,0.200000,33.831000
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Binders,37.764000,6,0.700000,-27.693600
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,82.800000,2,0.400000,-20.700000
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,20.724000,2,0.700000,-13.816000
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,4.896000,3,0.700000,-3.427200
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,4.752000,1,0.200000,1.603800
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,Technology,Copiers,959.984000,2,0.200000,335.994400
+"Second Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,14.368000,4,0.200000,4.490000
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,7.712000,2,0.200000,2.795600
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,Furniture,Tables,698.352000,3,0.200000,-17.458800
+"Second Class",Consumer,"United States",Layton,Utah,84041,West,"Office Supplies",Fasteners,4.960000,4,0.000000,2.331200
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Art,17.856000,4,0.200000,1.116000
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,509.970000,10,0.700000,-407.976000
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Fasteners,30.992000,13,0.200000,10.072400
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Technology,Phones,71.928000,12,0.400000,8.391600
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,"Office Supplies",Storage,88.800000,4,0.200000,-2.220000
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,Technology,Phones,47.976000,3,0.200000,4.797600
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Art,7.560000,3,0.000000,3.099600
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Paper,24.560000,2,0.000000,11.543200
+"Standard Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Art,12.960000,2,0.000000,4.147200
+"First Class","Home Office","United States","New York City","New York",10009,East,Technology,Accessories,6.790000,1,0.000000,2.308600
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Paper,24.560000,2,0.000000,11.543200
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,3.048000,1,0.200000,1.066800
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Paper,49.120000,4,0.000000,23.086400
+"First Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,4355.168000,4,0.200000,1415.429600
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,388.704000,6,0.200000,-4.858800
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Envelopes,8.260000,2,0.000000,3.799600
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Art,17.040000,4,0.000000,6.986400
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Paper,34.400000,5,0.000000,15.824000
+"Standard Class",Corporate,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Paper,36.240000,5,0.200000,11.325000
+"First Class",Corporate,"United States",Columbus,Georgia,31907,South,"Office Supplies",Appliances,647.840000,8,0.000000,168.438400
+"First Class",Corporate,"United States",Columbus,Georgia,31907,South,"Office Supplies",Labels,20.700000,2,0.000000,9.936000
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Labels,20.700000,2,0.000000,9.936000
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Chairs,488.646000,3,0.100000,86.870400
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Art,5.560000,2,0.000000,1.445600
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Furnishings,47.120000,8,0.000000,20.732800
+"Standard Class",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Storage,211.960000,4,0.000000,8.478400
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Binders,23.200000,4,0.000000,10.440000
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Supplies,7.360000,2,0.000000,0.147200
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,"Office Supplies",Storage,104.790000,7,0.000000,29.341200
+"Same Day",Corporate,"United States",Manchester,Connecticut,6040,East,Furniture,Bookcases,1043.920000,4,0.000000,271.419200
+"Standard Class",Consumer,"United States",Harlingen,Texas,78550,Central,"Office Supplies",Paper,25.920000,5,0.200000,9.396000
+"Standard Class",Consumer,"United States",Harlingen,Texas,78550,Central,"Office Supplies",Storage,53.424000,3,0.200000,4.674600
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,"Office Supplies",Binders,8.160000,5,0.700000,-5.712000
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,Technology,Accessories,1023.936000,8,0.200000,179.188800
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,"Office Supplies",Art,9.240000,1,0.200000,0.924000
+"Standard Class",Consumer,"United States",Tucson,Arizona,85705,West,Technology,Accessories,479.040000,10,0.200000,-29.940000
+"First Class",Corporate,"United States",Quincy,Illinois,62301,Central,"Office Supplies",Paper,99.136000,4,0.200000,30.980000
+"Standard Class",Corporate,"United States",Franklin,Massachusetts,2038,East,Furniture,Tables,1488.424000,7,0.300000,-297.684800
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Appliances,8.652000,3,0.800000,-20.332200
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Storage,23.832000,3,0.200000,2.681100
+"Standard Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Binders,12.176000,4,0.800000,-18.872800
+"First Class",Corporate,"United States","San Francisco",California,94109,West,"Office Supplies",Paper,50.960000,7,0.000000,25.480000
+"First Class",Corporate,"United States","San Francisco",California,94109,West,"Office Supplies",Binders,49.536000,3,0.200000,17.337600
+"Second Class",Corporate,"United States",Taylor,Michigan,48180,Central,Technology,Accessories,41.900000,2,0.000000,8.799000
+"Standard Class",Consumer,"United States","Pembroke Pines",Florida,33024,South,Furniture,Tables,375.457500,3,0.450000,-157.009500
+"Standard Class",Consumer,"United States","Pembroke Pines",Florida,33024,South,Technology,Accessories,83.976000,3,0.200000,-1.049700
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Technology,Machines,482.340000,4,0.700000,-337.638000
+"Standard Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,2.960000,1,0.200000,0.777000
+"First Class",Consumer,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Art,2.624000,1,0.200000,0.426400
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,23.360000,4,0.200000,7.884000
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,39.980000,2,0.000000,13.593200
+"Second Class",Consumer,"United States","Des Moines",Washington,98198,West,Technology,Phones,246.384000,2,0.200000,27.718200
+"Second Class",Consumer,"United States","Des Moines",Washington,98198,West,Technology,Copiers,1799.970000,3,0.000000,701.988300
+"Second Class",Corporate,"United States",Peoria,Illinois,61604,Central,"Office Supplies",Binders,12.462000,3,0.800000,-20.562300
+"Standard Class","Home Office","United States","Las Vegas",Nevada,89115,West,"Office Supplies",Binders,75.792000,3,0.200000,25.579800
+"Second Class",Corporate,"United States",Warwick,"Rhode Island",2886,East,"Office Supplies",Storage,49.960000,2,0.000000,9.492400
+"Second Class",Corporate,"United States",Warwick,"Rhode Island",2886,East,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,"Office Supplies",Supplies,70.120000,4,0.000000,21.036000
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Storage,35.952000,3,0.200000,3.595200
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,Furniture,Bookcases,2396.265600,4,0.320000,-317.152800
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,"Office Supplies",Storage,131.136000,4,0.200000,-32.784000
+"Second Class",Consumer,"United States",Houston,Texas,77036,Central,Technology,Accessories,57.584000,2,0.200000,0.719800
+"First Class",Consumer,"United States",Miami,Florida,33180,South,"Office Supplies",Paper,9.568000,2,0.200000,3.468400
+"Standard Class",Corporate,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Art,39.072000,6,0.200000,9.768000
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Appliances,35.910000,3,0.000000,9.695700
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,179.950000,5,0.000000,37.789500
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Copiers,1199.976000,3,0.200000,434.991300
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,27.150000,5,0.000000,13.303500
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Tables,1004.024000,7,0.200000,-112.952700
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,9.680000,1,0.000000,4.646400
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Labels,28.350000,9,0.000000,13.608000
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,55.980000,1,0.000000,27.430200
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Bookcases,1336.829000,13,0.150000,31.454800
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Chairs,113.568000,2,0.200000,-18.454800
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,139.860000,7,0.000000,65.734200
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,Furniture,Chairs,307.136000,4,0.200000,26.874400
+"Standard Class",Consumer,"United States","Huntington Beach",California,92646,West,"Office Supplies",Art,95.920000,8,0.000000,25.898400
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,Furniture,Chairs,383.800000,5,0.200000,38.380000
+"Standard Class",Corporate,"United States",Richmond,Kentucky,40475,South,"Office Supplies",Paper,5.780000,1,0.000000,2.832200
+"Standard Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Art,9.320000,4,0.000000,2.702800
+"Standard Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Envelopes,15.250000,1,0.000000,7.015000
+"First Class",Consumer,"United States",Louisville,Colorado,80027,West,Technology,Accessories,196.752000,6,0.200000,56.566200
+"Standard Class",Corporate,"United States",Lawrence,Massachusetts,1841,East,Furniture,Furnishings,56.560000,4,0.000000,14.705600
+"Standard Class",Corporate,"United States",Lawrence,Massachusetts,1841,East,"Office Supplies",Storage,32.700000,3,0.000000,8.502000
+"Second Class",Consumer,"United States",Jackson,Mississippi,39212,South,Furniture,Chairs,866.400000,4,0.000000,225.264000
+"Second Class",Corporate,"United States",Canton,Michigan,48187,Central,Furniture,Furnishings,28.400000,2,0.000000,11.076000
+"Second Class",Corporate,"United States",Canton,Michigan,48187,Central,"Office Supplies",Binders,287.920000,8,0.000000,138.201600
+"First Class","Home Office","United States","New Rochelle","New York",10801,East,Technology,Machines,69.990000,1,0.000000,30.095700
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Art,6.672000,6,0.200000,0.500400
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,"Office Supplies",Binders,189.588000,2,0.700000,-145.350800
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,Technology,Accessories,408.744000,7,0.200000,76.639500
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,Technology,Accessories,291.960000,5,0.200000,54.742500
+"Standard Class","Home Office","United States",Gastonia,"North Carolina",28052,South,"Office Supplies",Storage,4.768000,2,0.200000,-0.774800
+"First Class",Consumer,"United States",Lowell,Massachusetts,1852,East,"Office Supplies",Storage,714.300000,5,0.000000,207.147000
+"Standard Class",Consumer,"United States",Jacksonville,Florida,32216,South,"Office Supplies",Binders,4.812000,2,0.700000,-3.689200
+"Standard Class",Consumer,"United States",Jacksonville,Florida,32216,South,Technology,Accessories,247.800000,5,0.200000,-18.585000
+"Second Class","Home Office","United States",Chicago,Illinois,60623,Central,Technology,Machines,1007.979000,3,0.300000,43.199100
+"Second Class","Home Office","United States",Chicago,Illinois,60623,Central,"Office Supplies",Paper,313.488000,7,0.200000,113.639400
+"Standard Class",Corporate,"United States",Houston,Texas,77070,Central,"Office Supplies",Paper,31.872000,8,0.200000,11.553600
+"Second Class",Corporate,"United States","New York City","New York",10024,East,Furniture,Chairs,207.846000,3,0.100000,2.309400
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,Furniture,Furnishings,12.220000,1,0.000000,3.666000
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,194.940000,3,0.000000,23.392800
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Storage,70.950000,3,0.000000,20.575500
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Paper,91.360000,4,0.000000,42.025600
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,Furniture,Chairs,242.940000,3,0.000000,29.152800
+"Second Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Labels,22.050000,7,0.000000,10.584000
+"Second Class",Consumer,"United States",Columbus,Indiana,47201,Central,Furniture,Furnishings,2.910000,1,0.000000,1.367700
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,59.520000,3,0.000000,15.475200
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Storage,161.940000,3,0.000000,9.716400
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,263.880000,6,0.000000,71.247600
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,30.480000,3,0.000000,7.924800
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,9.840000,3,0.000000,2.853600
+"Second Class",Consumer,"United States",Auburn,"New York",13021,East,Technology,Phones,35.120000,4,0.000000,9.131200
+"Standard Class",Corporate,"United States",Akron,Ohio,44312,East,Furniture,Tables,284.364000,2,0.400000,-75.830400
+"Standard Class",Corporate,"United States",Akron,Ohio,44312,East,"Office Supplies",Storage,665.408000,2,0.200000,66.540800
+"Standard Class",Corporate,"United States",Norman,Oklahoma,73071,Central,Technology,Accessories,63.880000,4,0.000000,24.913200
+"Standard Class",Consumer,"United States",Concord,California,94521,West,Furniture,Chairs,129.568000,2,0.200000,-24.294000
+"Standard Class",Consumer,"United States",Decatur,Illinois,62521,Central,Furniture,Chairs,747.558000,3,0.300000,-96.114600
+"Standard Class",Consumer,"United States",Decatur,Illinois,62521,Central,"Office Supplies",Envelopes,8.928000,2,0.200000,3.348000
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Appliances,103.920000,4,0.000000,36.372000
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,Technology,Accessories,899.910000,9,0.000000,377.962200
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Binders,51.312000,3,0.200000,18.600600
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,Furniture,Furnishings,23.560000,5,0.200000,7.068000
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,Furniture,Tables,1272.630000,6,0.500000,-814.483200
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,28.485000,5,0.700000,-20.889000
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Supplies,185.376000,2,0.200000,-34.758000
+"Standard Class","Home Office","United States",Phoenix,Arizona,85023,West,"Office Supplies",Appliances,78.272000,2,0.200000,5.870400
+"Standard Class","Home Office","United States","Park Ridge",Illinois,60068,Central,Furniture,Furnishings,254.744000,7,0.600000,-312.061400
+"Standard Class",Corporate,"United States",Amarillo,Texas,79109,Central,Furniture,Bookcases,205.332800,2,0.320000,-36.235200
+"Second Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,4.788000,3,0.800000,-7.900200
+"Standard Class",Corporate,"United States",Lindenhurst,"New York",11757,East,"Office Supplies",Paper,55.480000,1,0.000000,26.630400
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,340.920000,3,0.000000,3.409200
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Bookcases,222.666000,2,0.150000,10.478400
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Phones,703.968000,4,0.200000,87.996000
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Storage,92.520000,6,0.000000,24.980400
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,62.650000,7,0.000000,28.819000
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,94.850000,5,0.000000,45.528000
+"Standard Class",Corporate,"United States","Los Angeles",California,90008,West,Technology,Phones,95.760000,6,0.200000,7.182000
+"Standard Class",Consumer,"United States",Troy,"New York",12180,East,Furniture,Furnishings,40.200000,3,0.000000,19.296000
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Art,14.700000,5,0.000000,6.615000
+"Standard Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Storage,704.250000,5,0.000000,84.510000
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Accessories,9.090000,3,0.000000,1.908900
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Art,5.960000,2,0.000000,1.668800
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,Technology,Accessories,159.980000,2,0.000000,57.592800
+"First Class","Home Office","United States","Los Angeles",California,90045,West,"Office Supplies",Labels,29.600000,2,0.000000,14.800000
+"First Class","Home Office","United States","Los Angeles",California,90045,West,Furniture,Bookcases,514.165000,5,0.150000,-30.245000
+"First Class","Home Office","United States","Los Angeles",California,90045,West,Technology,Phones,279.960000,5,0.200000,17.497500
+"First Class",Consumer,"United States",Chicago,Illinois,60610,Central,Technology,Phones,2735.952000,6,0.200000,341.994000
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,Technology,Phones,7.992000,1,0.200000,0.599400
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,Technology,Accessories,63.984000,2,0.200000,10.397400
+"Second Class","Home Office","United States",Huntsville,Texas,77340,Central,"Office Supplies",Art,70.368000,2,0.200000,6.157200
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,"Office Supplies",Storage,449.150000,5,0.000000,8.983000
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,"Office Supplies",Envelopes,11.070000,3,0.000000,5.092200
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,Technology,Accessories,93.980000,2,0.000000,13.157200
+"Second Class",Consumer,"United States",Memphis,Tennessee,38109,South,Furniture,Tables,189.882000,3,0.400000,-94.941000
+"Standard Class",Consumer,"United States",Fayetteville,Arkansas,72701,South,"Office Supplies",Envelopes,105.420000,2,0.000000,51.655800
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,"Office Supplies",Binders,119.616000,8,0.200000,40.370400
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Furnishings,255.760000,4,0.000000,81.843200
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Chairs,241.568000,2,0.200000,18.117600
+"Standard Class",Consumer,"United States","Costa Mesa",California,92627,West,Furniture,Furnishings,69.300000,9,0.000000,22.869000
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,22.620000,2,0.700000,-15.080000
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,14.952000,2,0.700000,-11.961600
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,Furniture,Chairs,801.568000,2,0.200000,50.098000
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Binders,2.376000,3,0.700000,-1.900800
+"Standard Class",Corporate,"United States",Parker,Colorado,80134,West,"Office Supplies",Paper,32.792000,1,0.200000,11.887100
+"Second Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Binders,15.920000,5,0.200000,5.373000
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Art,2.740000,1,0.000000,0.739800
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Art,8.340000,3,0.000000,2.168400
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Storage,46.740000,3,0.000000,11.685000
+"Standard Class",Consumer,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Binders,6354.950000,5,0.000000,3177.475000
+"First Class",Consumer,"United States",Gladstone,Missouri,64118,Central,Furniture,Furnishings,126.300000,3,0.000000,40.416000
+"First Class",Consumer,"United States",Gladstone,Missouri,64118,Central,Technology,Accessories,38.040000,2,0.000000,12.172800
+"First Class",Consumer,"United States",Newark,Ohio,43055,East,"Office Supplies",Art,7.152000,3,0.200000,0.715200
+"Standard Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Art,6.630000,3,0.000000,1.790100
+"Standard Class",Consumer,"United States","Los Angeles",California,90049,West,"Office Supplies",Art,5.880000,2,0.000000,1.705200
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,Technology,Copiers,2999.950000,5,0.000000,1379.977000
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Storage,51.450000,3,0.000000,13.891500
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Paper,11.960000,2,0.000000,5.382000
+"Standard Class","Home Office","United States","Great Falls",Montana,59405,West,"Office Supplies",Storage,1126.020000,3,0.000000,56.301000
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,Technology,Accessories,18.392000,1,0.200000,5.287700
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Storage,129.568000,2,0.200000,-25.913600
+"Standard Class",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,14.112000,9,0.800000,-21.168000
+"First Class",Corporate,"United States",Detroit,Michigan,48234,Central,Furniture,Tables,210.980000,2,0.000000,21.098000
+"First Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Phones,55.176000,3,0.200000,-12.414600
+"First Class",Consumer,"United States","Los Angeles",California,90032,West,Technology,Accessories,66.260000,2,0.000000,27.166600
+"Standard Class",Consumer,"United States",Lawrence,Massachusetts,1841,East,"Office Supplies",Fasteners,22.200000,5,0.000000,10.434000
+"Standard Class","Home Office","United States",Lakeland,Florida,33801,South,Furniture,Chairs,683.952000,3,0.200000,42.747000
+"Standard Class","Home Office","United States",Lakeland,Florida,33801,South,Furniture,Furnishings,45.696000,3,0.200000,5.140800
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Storage,36.336000,3,0.200000,-7.267200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Supplies,666.248000,1,0.200000,-149.905800
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Envelopes,52.512000,6,0.200000,19.692000
+"Second Class",Corporate,"United States","Los Angeles",California,90036,West,Furniture,Chairs,190.720000,1,0.200000,11.920000
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,Furniture,Furnishings,47.940000,3,0.000000,2.397000
+"Second Class",Consumer,"United States",Montgomery,Alabama,36116,South,Technology,Phones,979.950000,5,0.000000,274.386000
+"Second Class",Consumer,"United States",Montgomery,Alabama,36116,South,"Office Supplies",Binders,22.750000,5,0.000000,11.375000
+"Standard Class",Consumer,"United States",Mesa,Arizona,85204,West,"Office Supplies",Storage,16.768000,2,0.200000,1.467200
+"Second Class",Consumer,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Binders,42.616000,7,0.800000,-68.185600
+"Standard Class","Home Office","United States","New York City","New York",10009,East,"Office Supplies",Binders,10.752000,4,0.200000,3.360000
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Appliances,152.940000,3,0.000000,41.293800
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Chairs,283.920000,4,0.000000,70.980000
+"First Class",Consumer,"United States","Green Bay",Wisconsin,54302,Central,Technology,Accessories,468.900000,6,0.000000,206.316000
+"First Class",Corporate,"United States",Tucson,Arizona,85705,West,Technology,Phones,380.864000,8,0.200000,38.086400
+"Standard Class",Consumer,"United States",Springfield,Ohio,45503,East,"Office Supplies",Storage,646.776000,9,0.200000,-145.524600
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Technology,Accessories,58.112000,2,0.200000,7.264000
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Technology,Phones,100.792000,1,0.200000,6.299500
+"Standard Class",Consumer,"United States","Fort Worth",Texas,76106,Central,Furniture,Furnishings,66.112000,4,0.600000,-84.292800
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Binders,41.280000,6,0.200000,13.932000
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,13.360000,2,0.000000,6.412800
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Storage,250.272000,9,0.200000,15.642000
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Binders,11.364000,3,0.800000,-17.046000
+"Second Class",Corporate,"United States",Chicago,Illinois,60653,Central,"Office Supplies",Supplies,8.720000,5,0.200000,-1.744000
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Chairs,1121.568000,2,0.200000,0.000000
+"First Class",Consumer,"United States",Jacksonville,Florida,32216,South,Furniture,Furnishings,34.504000,1,0.200000,6.038200
+"Standard Class",Consumer,"United States",Houston,Texas,77070,Central,"Office Supplies",Fasteners,10.824000,3,0.200000,2.570700
+"Second Class",Corporate,"United States",Anaheim,California,92804,West,"Office Supplies",Storage,1295.780000,2,0.000000,310.987200
+"Second Class",Consumer,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Art,19.456000,4,0.200000,3.404800
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Labels,20.700000,2,0.000000,9.936000
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,Furniture,Tables,1335.680000,4,0.200000,-217.048000
+"Standard Class",Consumer,"United States","Los Angeles",California,90045,West,"Office Supplies",Paper,32.400000,5,0.000000,15.552000
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,Furniture,Furnishings,42.600000,3,0.000000,16.614000
+"Second Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Binders,84.056000,7,0.200000,27.318200
+"Second Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Appliances,13.000000,5,0.200000,1.300000
+"Second Class",Consumer,"United States",Tampa,Florida,33614,South,Furniture,Furnishings,13.128000,3,0.200000,3.774300
+"First Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Fasteners,3.960000,2,0.000000,0.000000
+"First Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Labels,2.610000,1,0.000000,1.200600
+"First Class",Consumer,"United States","Los Angeles",California,90008,West,Technology,Phones,374.376000,3,0.200000,46.797000
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,91.840000,8,0.000000,45.001600
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,81.088000,7,0.200000,27.367200
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,19.440000,3,0.000000,9.331200
+"Standard Class",Corporate,"United States",Seattle,Washington,98105,West,Furniture,Chairs,451.152000,3,0.200000,0.000000
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Labels,72.450000,7,0.000000,34.776000
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Fasteners,13.960000,4,0.000000,6.421600
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,33.264000,7,0.200000,11.226600
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,Technology,Phones,14.850000,3,0.000000,4.009500
+"Standard Class",Consumer,"United States",Marysville,Washington,98270,West,"Office Supplies",Art,8.820000,3,0.000000,2.381400
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Paper,160.720000,14,0.000000,78.752800
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Paper,19.920000,4,0.000000,9.760800
+"Second Class",Consumer,"United States","Long Beach",California,90805,West,"Office Supplies",Supplies,7.300000,2,0.000000,2.190000
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Storage,69.712000,2,0.200000,8.714000
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,Furniture,Furnishings,8.792000,1,0.600000,-5.714800
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Supplies,51.520000,4,0.000000,1.545600
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,470.376000,3,0.200000,52.917300
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,105.584000,2,0.200000,9.238600
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Appliances,31.152000,3,0.200000,3.504600
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Binders,6.783000,7,0.700000,-4.748100
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,406.368000,4,0.200000,30.477600
+"Standard Class",Consumer,"United States",Richmond,Kentucky,40475,South,Furniture,Chairs,70.980000,1,0.000000,4.968600
+"Standard Class",Consumer,"United States",Richmond,Kentucky,40475,South,"Office Supplies",Labels,294.930000,3,0.000000,144.515700
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,Technology,Phones,84.784000,2,0.200000,-20.136200
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Paper,20.736000,4,0.200000,7.257600
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Binders,16.821000,3,0.700000,-12.896100
+"Standard Class",Consumer,"United States",Salem,Oregon,97301,West,"Office Supplies",Paper,10.368000,2,0.200000,3.628800
+"Standard Class",Consumer,"United States",Laredo,Texas,78041,Central,"Office Supplies",Art,9.344000,2,0.200000,1.168000
+"Standard Class",Consumer,"United States",Laredo,Texas,78041,Central,Technology,Accessories,31.200000,3,0.200000,9.750000
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,"Office Supplies",Appliances,76.120000,2,0.000000,22.074800
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Copiers,1199.976000,3,0.200000,434.991300
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Technology,Phones,445.960000,5,0.200000,55.745000
+"Standard Class",Consumer,"United States","San Diego",California,92024,West,Furniture,Furnishings,327.760000,8,0.000000,91.772800
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Supplies,11.632000,2,0.200000,1.017800
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,Technology,Phones,143.982000,3,0.400000,-28.796400
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,Technology,Phones,494.376000,4,0.400000,-115.354400
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Supplies,5.840000,2,0.200000,0.730000
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Storage,142.776000,1,0.200000,17.847000
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,Furniture,Furnishings,45.696000,3,0.200000,5.140800
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Binders,7.218000,3,0.700000,-5.533800
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Binders,43.188000,4,0.700000,-31.671200
+"Standard Class",Consumer,"United States",Tampa,Florida,33614,South,"Office Supplies",Paper,131.904000,3,0.200000,47.815200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,3.282000,2,0.700000,-2.625600
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Art,21.168000,9,0.200000,2.381400
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,55.188000,2,0.400000,-10.117800
+"First Class",Corporate,"United States",Dallas,Texas,75217,Central,Technology,Phones,369.576000,3,0.200000,41.577300
+"First Class",Corporate,"United States",Dallas,Texas,75217,Central,"Office Supplies",Labels,15.712000,4,0.200000,5.695600
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Paper,8.448000,2,0.200000,2.640000
+"Second Class",Corporate,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,728.946000,9,0.400000,-157.938300
+"Second Class",Consumer,"United States","Grove City",Ohio,43123,East,Technology,Phones,119.940000,10,0.400000,15.992000
+"Second Class",Consumer,"United States","Grove City",Ohio,43123,East,"Office Supplies",Binders,3.648000,2,0.700000,-2.796800
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,40.480000,2,0.000000,15.787200
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,9.940000,2,0.000000,3.081400
+"Second Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Binders,107.424000,9,0.200000,33.570000
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Technology,Phones,37.910000,1,0.000000,10.993900
+"Second Class",Corporate,"United States","New York City","New York",10011,East,Furniture,Furnishings,88.020000,3,0.000000,27.286200
+"Standard Class",Consumer,"United States",Chicago,Illinois,60610,Central,"Office Supplies",Binders,8.690000,5,0.800000,-14.773000
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,Furniture,Chairs,301.960000,2,0.000000,87.568400
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Appliances,555.210000,5,0.100000,178.901000
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Storage,523.480000,4,0.000000,130.870000
+"Standard Class",Corporate,"United States",Dearborn,Michigan,48126,Central,"Office Supplies",Art,161.820000,9,0.000000,46.927800
+"Standard Class","Home Office","United States","New York City","New York",10009,East,Furniture,Furnishings,35.560000,7,0.000000,12.090400
+"Standard Class",Consumer,"United States",Seattle,Washington,98115,West,"Office Supplies",Appliances,97.160000,2,0.000000,28.176400
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,15.240000,5,0.200000,5.143500
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,13.230000,3,0.000000,6.085800
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Storage,243.384000,3,0.200000,-51.719100
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Accessories,119.800000,5,0.200000,29.950000
+"Second Class",Consumer,"United States",Aurora,Colorado,80013,West,Technology,Phones,300.768000,4,0.200000,30.076800
+"Second Class",Consumer,"United States",Miami,Florida,33180,South,Technology,Accessories,17.880000,3,0.200000,2.458500
+"Second Class",Consumer,"United States",Miami,Florida,33180,South,"Office Supplies",Labels,235.944000,3,0.200000,85.529700
+"Second Class",Corporate,"United States","Warner Robins",Georgia,31088,South,Furniture,Chairs,392.940000,3,0.000000,43.223400
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Binders,18.882000,3,0.700000,-13.846800
+"Standard Class",Consumer,"United States",Aurora,Colorado,80013,West,"Office Supplies",Appliances,122.328000,3,0.200000,12.232800
+"Standard Class","Home Office","United States",Vallejo,California,94591,West,Furniture,Furnishings,1049.200000,5,0.000000,272.792000
+"Standard Class","Home Office","United States",Vallejo,California,94591,West,"Office Supplies",Binders,15.424000,4,0.200000,5.012800
+"Standard Class",Corporate,"United States",Minneapolis,Minnesota,55407,Central,Furniture,Furnishings,18.840000,3,0.000000,6.028800
+"Second Class",Consumer,"United States","Mission Viejo",California,92691,West,"Office Supplies",Storage,330.400000,2,0.000000,85.904000
+"Second Class",Consumer,"United States","Mission Viejo",California,92691,West,"Office Supplies",Labels,26.250000,7,0.000000,12.600000
+"Standard Class",Consumer,"United States","Rochester Hills",Michigan,48307,Central,Technology,Accessories,132.520000,4,0.000000,54.333200
+"Standard Class","Home Office","United States",Plainfield,"New Jersey",7060,East,"Office Supplies",Paper,6.480000,1,0.000000,3.175200
+"Standard Class","Home Office","United States",Columbus,Indiana,47201,Central,"Office Supplies",Appliances,209.300000,2,0.000000,56.511000
+"Standard Class",Corporate,"United States","Sierra Vista",Arizona,85635,West,"Office Supplies",Fasteners,31.560000,5,0.200000,9.862500
+"Standard Class",Corporate,"United States","Sierra Vista",Arizona,85635,West,"Office Supplies",Appliances,30.144000,2,0.200000,3.014400
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Furniture,Furnishings,14.800000,4,0.000000,6.068000
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Technology,Phones,302.376000,3,0.200000,22.678200
+"Second Class",Corporate,"United States",Vancouver,Washington,98661,West,Technology,Accessories,316.000000,4,0.000000,31.600000
+"Standard Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Paper,379.400000,10,0.000000,178.318000
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Paper,97.820000,2,0.000000,45.975400
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Technology,Accessories,103.120000,8,0.000000,10.312000
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Appliances,113.552000,2,0.200000,8.516400
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Binders,3.318000,2,0.700000,-2.654400
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Envelopes,134.288000,2,0.200000,45.322200
+"Same Day","Home Office","United States",Aurora,Illinois,60505,Central,Furniture,Chairs,701.372000,2,0.300000,-50.098000
+"Same Day","Home Office","United States",Aurora,Illinois,60505,Central,"Office Supplies",Binders,2.308000,2,0.800000,-3.462000
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Storage,999.432000,7,0.200000,124.929000
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Storage,724.080000,14,0.200000,-135.765000
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,Furniture,Tables,918.785000,5,0.300000,-118.129500
+"Standard Class",Consumer,"United States",Arlington,Texas,76017,Central,"Office Supplies",Binders,2.724000,3,0.800000,-4.222200
+"Standard Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Storage,459.950000,5,0.000000,18.398000
+"Same Day",Consumer,"United States",Louisville,Kentucky,40214,South,"Office Supplies",Fasteners,10.740000,3,0.000000,5.262600
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,"Office Supplies",Supplies,23.760000,3,0.200000,2.079000
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,"Office Supplies",Paper,85.056000,3,0.200000,28.706400
+"Second Class",Corporate,"United States",Dallas,Texas,75081,Central,Technology,Phones,381.576000,3,0.200000,28.618200
+"First Class",Consumer,"United States",Cleveland,Ohio,44105,East,Furniture,Furnishings,30.360000,5,0.200000,8.728500
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,Furniture,Furnishings,23.976000,3,0.600000,-14.385600
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,Furniture,Tables,108.925000,1,0.500000,-71.890500
+"Standard Class","Home Office","United States",Chicago,Illinois,60653,Central,"Office Supplies",Paper,36.352000,8,0.200000,11.360000
+"Standard Class",Consumer,"United States",Quincy,Illinois,62301,Central,"Office Supplies",Art,19.560000,5,0.200000,1.711500
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Appliances,61.440000,3,0.000000,16.588800
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Paper,38.900000,5,0.000000,17.505000
+"First Class",Consumer,"United States",Columbus,Indiana,47201,Central,Technology,Accessories,99.390000,3,0.000000,40.749900
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Appliances,2.688000,3,0.800000,-7.392000
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,Technology,Accessories,27.816000,3,0.200000,4.520100
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,Furniture,Furnishings,82.524000,3,0.600000,-41.262000
+"Standard Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Binders,182.994000,3,0.800000,-320.239500
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,14.352000,3,0.200000,4.664400
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,64.960000,2,0.000000,2.598400
+"Standard Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Storage,68.600000,4,0.000000,18.522000
+"Same Day",Corporate,"United States",Burlington,"North Carolina",27217,South,Technology,Machines,7999.980000,4,0.500000,-3839.990400
+"Same Day",Corporate,"United States",Burlington,"North Carolina",27217,South,"Office Supplies",Appliances,167.440000,2,0.200000,14.651000
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,Technology,Accessories,479.970000,3,0.000000,163.189800
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Labels,14.620000,2,0.000000,6.871400
+"First Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Paper,19.440000,3,0.000000,9.331200
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,191.984000,2,0.200000,4.799600
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,Furniture,Furnishings,104.010000,1,0.000000,14.561400
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,Technology,Phones,284.820000,1,0.000000,74.053200
+"Second Class",Consumer,"United States",Waynesboro,Virginia,22980,South,"Office Supplies",Storage,36.840000,3,0.000000,10.315200
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,Technology,Accessories,166.240000,1,0.000000,24.936000
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,"Office Supplies",Paper,33.400000,5,0.000000,16.032000
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Art,198.272000,8,0.200000,17.348800
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Labels,47.360000,4,0.200000,17.760000
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Envelopes,200.984000,7,0.200000,62.807500
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Labels,97.696000,4,0.200000,31.751200
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Art,2.696000,1,0.200000,0.808800
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Binders,18.588000,2,0.700000,-13.631200
+"First Class","Home Office","United States",Chester,Pennsylvania,19013,East,"Office Supplies",Binders,4.896000,3,0.700000,-3.427200
+"Standard Class",Corporate,"United States",Cleveland,Ohio,44105,East,Furniture,Furnishings,15.072000,3,0.200000,4.144800
+"Second Class",Corporate,"United States",Seattle,Washington,98103,West,Furniture,Furnishings,209.880000,3,0.000000,35.679600
+"Standard Class",Consumer,"United States","Long Beach",California,90805,West,Furniture,Tables,369.912000,3,0.200000,-13.871700
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,"Office Supplies",Paper,10.368000,2,0.200000,3.628800
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,"Office Supplies",Appliances,166.840000,5,0.200000,18.769500
+"Standard Class",Corporate,"United States",Cary,"North Carolina",27511,South,Technology,Accessories,15.216000,1,0.200000,2.282400
+"First Class",Consumer,"United States","New York City","New York",10035,East,Technology,Accessories,119.960000,4,0.000000,52.782400
+"First Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Bookcases,883.920000,5,0.200000,-110.490000
+"First Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Binders,46.720000,8,0.200000,15.768000
+"First Class","Home Office","United States","New York City","New York",10035,East,"Office Supplies",Paper,55.480000,1,0.000000,26.630400
+"Standard Class",Consumer,"United States","Palm Coast",Florida,32137,South,"Office Supplies",Envelopes,24.448000,4,0.200000,8.862400
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,"Office Supplies",Appliances,281.340000,6,0.000000,109.722600
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,Technology,Phones,307.980000,2,0.000000,89.314200
+"Standard Class",Corporate,"United States","Mount Vernon","New York",10550,East,Technology,Accessories,299.970000,3,0.000000,113.988600
+"Second Class",Corporate,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,19.920000,5,0.200000,6.972000
+"First Class",Consumer,"United States",Dover,Delaware,19901,East,Furniture,Furnishings,9.940000,2,0.000000,3.081400
+"Standard Class",Consumer,"United States",Newark,Ohio,43055,East,Furniture,Furnishings,103.056000,3,0.200000,24.475800
+"Standard Class","Home Office","United States",Orem,Utah,84057,West,"Office Supplies",Binders,59.808000,3,0.200000,19.437600
+"Standard Class","Home Office","United States",Orem,Utah,84057,West,Furniture,Furnishings,73.320000,6,0.000000,21.996000
+"Standard Class","Home Office","United States","Los Angeles",California,90045,West,"Office Supplies",Paper,146.820000,3,0.000000,73.410000
+"Standard Class",Corporate,"United States",Detroit,Michigan,48205,Central,Furniture,Tables,1652.940000,3,0.000000,231.411600
+"Standard Class",Corporate,"United States",Detroit,Michigan,48205,Central,"Office Supplies",Storage,296.370000,3,0.000000,80.019900
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19140,East,Furniture,Furnishings,129.920000,5,0.200000,21.112000
+"Standard Class",Corporate,"United States",Hialeah,Florida,33012,South,"Office Supplies",Supplies,45.584000,7,0.200000,5.128200
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,"Office Supplies",Envelopes,17.568000,2,0.200000,6.368400
+"Standard Class",Consumer,"United States",Austin,Texas,78745,Central,Technology,Phones,55.992000,1,0.200000,5.599200
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Paper,182.720000,8,0.000000,84.051200
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,Furniture,Tables,400.032000,2,0.400000,-153.345600
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Storage,33.630000,3,0.000000,10.089000
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,Furniture,Chairs,542.646000,3,0.100000,102.499800
+"First Class",Consumer,"United States",Oceanside,"New York",11572,East,"Office Supplies",Labels,6.300000,2,0.000000,3.024000
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Storage,242.940000,3,0.000000,9.717600
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,Technology,Accessories,179.970000,3,0.000000,86.385600
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,99.696000,6,0.200000,33.647400
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,27.936000,4,0.200000,9.428400
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,Furniture,Bookcases,84.980000,1,0.000000,18.695600
+"Standard Class","Home Office","United States",Seattle,Washington,98115,West,"Office Supplies",Binders,18.720000,5,0.200000,6.552000
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,49.980000,2,0.000000,8.496600
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Labels,11.784000,3,0.200000,4.271700
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Storage,272.736000,3,0.200000,-64.774800
+"Standard Class","Home Office","United States",Naperville,Illinois,60540,Central,"Office Supplies",Binders,3.540000,2,0.800000,-5.487000
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Supplies,51.520000,5,0.200000,-10.948000
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Paper,3.528000,1,0.200000,1.146600
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Paper,4.624000,1,0.200000,1.676200
+"Standard Class",Consumer,"United States",Dallas,Texas,75220,Central,"Office Supplies",Supplies,55.168000,4,0.200000,6.206400
+"Same Day",Corporate,"United States","San Diego",California,92105,West,Furniture,Tables,567.120000,10,0.200000,-28.356000
+"Same Day",Corporate,"United States","San Diego",California,92105,West,"Office Supplies",Storage,359.320000,4,0.000000,7.186400
+"Second Class",Consumer,"United States",Evanston,Illinois,60201,Central,Technology,Phones,11.992000,1,0.200000,0.899400
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Binders,58.050000,3,0.000000,26.703000
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,Furniture,Furnishings,157.740000,11,0.000000,56.786400
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Art,56.980000,7,0.000000,22.792000
+"Standard Class",Consumer,"United States",Trenton,Michigan,48183,Central,"Office Supplies",Binders,2.880000,1,0.000000,1.411200
+"First Class",Corporate,"United States","San Francisco",California,94110,West,Technology,Copiers,1199.976000,3,0.200000,374.992500
+"Standard Class",Consumer,"United States","Los Angeles",California,90036,West,Furniture,Furnishings,79.920000,4,0.000000,28.771200
+"Standard Class",Corporate,"United States",Jacksonville,Florida,32216,South,Furniture,Tables,383.438000,4,0.450000,-167.318400
+"Standard Class",Consumer,"United States","Cottage Grove",Minnesota,55016,Central,"Office Supplies",Storage,24.560000,2,0.000000,6.876800
+"Standard Class",Consumer,"United States","Cottage Grove",Minnesota,55016,Central,Technology,Accessories,119.800000,4,0.000000,47.920000
+"Standard Class",Corporate,"United States","New York City","New York",10009,East,"Office Supplies",Binders,13.128000,3,0.200000,4.266600
+"Standard Class",Corporate,"United States","Green Bay",Wisconsin,54302,Central,"Office Supplies",Paper,22.720000,4,0.000000,10.224000
+"Standard Class",Consumer,"United States","Los Angeles",California,90004,West,"Office Supplies",Paper,58.320000,9,0.000000,27.993600
+"Standard Class",Corporate,"United States",Atlanta,Georgia,30318,South,"Office Supplies",Labels,12.390000,3,0.000000,5.699400
+"Standard Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Phones,107.982000,3,0.400000,-26.995500
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Envelopes,11.360000,2,0.000000,5.339200
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Envelopes,50.940000,3,0.000000,25.470000
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,Technology,Accessories,646.740000,6,0.000000,258.696000
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Binders,5.640000,3,0.000000,2.707200
+"Second Class",Corporate,"United States","Bossier City",Louisiana,71111,South,"Office Supplies",Storage,572.580000,6,0.000000,34.354800
+"Standard Class",Corporate,"United States","Saint Petersburg",Florida,33710,South,Furniture,Furnishings,310.880000,2,0.200000,23.316000
+"Standard Class",Consumer,"United States",Arlington,Virginia,22204,South,Furniture,Chairs,641.960000,2,0.000000,179.748800
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,18.280000,2,0.000000,9.140000
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,Technology,Phones,207.000000,3,0.000000,51.750000
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,32.350000,5,0.000000,16.175000
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Binders,7.710000,1,0.000000,3.469500
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,"Office Supplies",Art,40.300000,2,0.000000,10.881000
+"Standard Class",Corporate,"United States","Des Moines",Iowa,50315,Central,Furniture,Furnishings,34.580000,7,0.000000,14.523600
+"Standard Class",Consumer,"United States",Cincinnati,Ohio,45231,East,"Office Supplies",Art,32.760000,7,0.200000,3.685500
+"First Class","Home Office","United States","San Francisco",California,94110,West,Furniture,Chairs,544.008000,3,0.200000,40.800600
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,59.940000,3,0.000000,28.171800
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,23.920000,4,0.000000,11.720800
+"First Class","Home Office","United States","San Francisco",California,94110,West,"Office Supplies",Paper,4.280000,1,0.000000,1.926000
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,"Office Supplies",Binders,32.070000,5,0.700000,-22.449000
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Accessories,24.000000,2,0.200000,-2.700000
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Furniture,Bookcases,35.490000,1,0.500000,-15.615600
+"Second Class",Consumer,"United States",Columbus,Ohio,43229,East,Technology,Accessories,47.984000,2,0.200000,0.599800
+"Standard Class",Corporate,"United States",Columbia,"South Carolina",29203,South,"Office Supplies",Envelopes,186.690000,3,0.000000,87.744300
+"Second Class",Consumer,"United States",Lancaster,California,93534,West,"Office Supplies",Binders,17.456000,2,0.200000,5.891400
+"Standard Class",Consumer,"United States",Lancaster,California,93534,West,Furniture,Chairs,348.928000,2,0.200000,34.892800
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Binders,143.960000,4,0.000000,69.100800
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Storage,15.420000,1,0.000000,4.163400
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,"Office Supplies",Binders,43.040000,8,0.000000,21.089600
+"Standard Class",Consumer,"United States",Richmond,Virginia,23223,South,Furniture,Chairs,332.940000,3,0.000000,79.905600
+"Same Day",Consumer,"United States",Asheville,"North Carolina",28806,South,Technology,Phones,1363.960000,5,0.200000,85.247500
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Labels,9.960000,2,0.000000,4.581600
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,21.720000,4,0.000000,10.642800
+"Standard Class",Consumer,"United States",Rochester,Minnesota,55901,Central,"Office Supplies",Binders,20.160000,7,0.000000,9.878400
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Paper,132.790000,7,0.000000,63.739200
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"First Class",Corporate,"United States",Rochester,"New York",14609,East,"Office Supplies",Labels,21.560000,7,0.000000,10.348800
+"Standard Class",Consumer,"United States","Lake Elsinore",California,92530,West,Furniture,Chairs,283.920000,5,0.200000,17.745000
+"First Class",Corporate,"United States","San Diego",California,92105,West,Furniture,Furnishings,22.230000,1,0.000000,7.335900
+"First Class",Corporate,"United States","San Diego",California,92105,West,Technology,Phones,215.968000,2,0.200000,18.897200
+"Second Class",Corporate,"United States","New York City","New York",10024,East,"Office Supplies",Appliances,355.320000,9,0.000000,99.489600
+"Standard Class",Corporate,"United States",Monroe,Louisiana,71203,South,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"First Class",Consumer,"United States","San Francisco",California,94122,West,Furniture,Furnishings,18.280000,2,0.000000,6.215200
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,"Office Supplies",Art,43.176000,3,0.200000,4.317600
+"Standard Class",Consumer,"United States",Denver,Colorado,80219,West,Technology,Phones,1983.968000,4,0.200000,247.996000
+"First Class",Consumer,"United States",Omaha,Nebraska,68104,Central,Furniture,Furnishings,28.400000,2,0.000000,11.076000
+"First Class",Consumer,"United States",Omaha,Nebraska,68104,Central,Technology,Accessories,149.970000,3,0.000000,50.989800
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,"Office Supplies",Art,11.520000,4,0.000000,3.225600
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,Furniture,Tables,1298.550000,5,0.000000,311.652000
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,"Office Supplies",Appliances,213.920000,4,0.000000,62.036800
+"First Class",Consumer,"United States",Edmonds,Washington,98026,West,Technology,Accessories,25.780000,2,0.000000,2.578000
+"Same Day",Consumer,"United States","Santa Ana",California,92704,West,Furniture,Furnishings,18.280000,2,0.000000,6.215200
+"Same Day",Consumer,"United States","Santa Ana",California,92704,West,Technology,Accessories,1399.930000,7,0.000000,601.969900
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,"Office Supplies",Paper,51.840000,8,0.000000,24.883200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,5.344000,1,0.200000,1.870400
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,41.472000,8,0.200000,14.515200
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,3.168000,3,0.700000,-2.428800
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,Furniture,Chairs,1228.465000,5,0.300000,0.000000
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Binders,31.086000,3,0.700000,-22.796400
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,335.520000,4,0.200000,117.432000
+"Standard Class",Consumer,"United States",Belleville,"New Jersey",7109,East,Technology,Accessories,239.970000,3,0.000000,71.991000
+"Standard Class",Consumer,"United States",Belleville,"New Jersey",7109,East,"Office Supplies",Labels,9.820000,2,0.000000,4.811800
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,67.800000,4,0.000000,4.068000
+"Standard Class",Consumer,"United States","San Francisco",California,94110,West,Technology,Accessories,167.970000,3,0.000000,40.312800
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Fasteners,35.000000,7,0.000000,16.800000
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Supplies,37.240000,4,0.000000,10.799600
+"Standard Class",Consumer,"United States",Lakeville,Minnesota,55044,Central,"Office Supplies",Envelopes,15.280000,2,0.000000,7.487200
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Furniture,Chairs,301.960000,2,0.000000,90.588000
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,"Office Supplies",Appliances,180.660000,3,0.000000,50.584800
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Technology,Phones,191.980000,2,0.000000,51.834600
+"Second Class",Consumer,"United States",Florence,Kentucky,41042,South,Technology,Phones,65.990000,1,0.000000,17.157400
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,"Office Supplies",Art,35.216000,2,0.200000,2.641200
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,"Office Supplies",Appliances,23.696000,2,0.200000,6.516400
+"Standard Class",Corporate,"United States",Tampa,Florida,33614,South,Technology,Machines,265.475000,1,0.500000,-111.499500
+"Second Class",Consumer,"United States",Tyler,Texas,75701,Central,"Office Supplies",Binders,51.184000,4,0.800000,-79.335200
+"Standard Class","Home Office","United States",Columbia,Tennessee,38401,South,"Office Supplies",Paper,9.664000,2,0.200000,3.261600
+"Standard Class",Corporate,"United States","Fort Worth",Texas,76106,Central,Technology,Phones,21.072000,3,0.200000,1.580400
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Art,60.450000,3,0.000000,16.321500
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,"Office Supplies",Art,11.520000,4,0.000000,3.340800
+"Standard Class",Corporate,"United States","New York City","New York",10035,East,Furniture,Bookcases,186.048000,4,0.200000,9.302400
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Binders,37.440000,4,0.200000,11.700000
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Binders,26.976000,4,0.200000,8.767200
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Supplies,11.360000,2,0.000000,3.294400
+"First Class",Corporate,"United States","Los Angeles",California,90036,West,"Office Supplies",Labels,14.620000,2,0.000000,6.871400
+"Standard Class",Consumer,"United States",Louisville,Kentucky,40214,South,Technology,Phones,83.720000,7,0.000000,23.441600
+"Standard Class",Consumer,"United States",Louisville,Kentucky,40214,South,Furniture,Chairs,287.940000,3,0.000000,77.743800
+"Standard Class",Consumer,"United States",Lorain,Ohio,44052,East,Furniture,Furnishings,48.896000,4,0.200000,8.556800
+"Standard Class",Corporate,"United States",Linden,"New Jersey",7036,East,Technology,Accessories,115.360000,7,0.000000,49.604800
+"Second Class",Corporate,"United States",Salinas,California,93905,West,"Office Supplies",Art,5.160000,2,0.000000,1.341600
+"Second Class",Corporate,"United States",Salinas,California,93905,West,"Office Supplies",Paper,38.880000,6,0.000000,18.662400
+"Standard Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Art,185.880000,6,0.000000,50.187600
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Furnishings,44.460000,2,0.000000,14.671800
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Storage,242.940000,3,0.000000,9.717600
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Paper,39.960000,2,0.000000,18.781200
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Supplies,102.300000,10,0.000000,26.598000
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,"Office Supplies",Storage,21.360000,2,0.000000,5.767200
+"Standard Class","Home Office","United States","New Brunswick","New Jersey",8901,East,"Office Supplies",Paper,7.610000,1,0.000000,3.576700
+"Standard Class","Home Office","United States","New Brunswick","New Jersey",8901,East,"Office Supplies",Fasteners,7.160000,2,0.000000,3.580000
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Supplies,7.360000,2,0.000000,0.147200
+"Standard Class",Consumer,"United States","San Francisco",California,94122,West,"Office Supplies",Art,23.100000,2,0.000000,10.626000
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,Technology,Accessories,191.472000,6,0.200000,40.687800
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,"Office Supplies",Art,5.248000,2,0.200000,0.590400
+"Second Class",Corporate,"United States",Jacksonville,Florida,32216,South,Technology,Phones,59.184000,2,0.200000,5.178600
+"Standard Class",Corporate,"United States",Springfield,Virginia,22153,South,"Office Supplies",Labels,2.890000,1,0.000000,1.358300
+"Standard Class",Corporate,"United States",Springfield,Virginia,22153,South,Furniture,Furnishings,51.940000,1,0.000000,21.295400
+"First Class",Corporate,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Labels,15.936000,4,0.200000,5.179200
+"Standard Class",Corporate,"United States",Lancaster,Pennsylvania,17602,East,"Office Supplies",Binders,44.910000,6,0.700000,-35.928000
+"First Class","Home Office","United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Binders,1141.470000,5,0.700000,-760.980000
+"First Class","Home Office","United States",Philadelphia,Pennsylvania,19143,East,Technology,Phones,280.782000,3,0.400000,-46.797000
+"First Class",Consumer,"United States",Concord,"New Hampshire",3301,East,"Office Supplies",Paper,34.440000,3,0.000000,17.220000
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Paper,11.360000,2,0.000000,5.225600
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,106.344000,7,0.200000,37.220400
+"Standard Class",Consumer,"United States",Charlotte,"North Carolina",28205,South,"Office Supplies",Paper,192.160000,5,0.200000,67.256000
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Furniture,Furnishings,322.590000,3,0.000000,64.518000
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Technology,Accessories,29.990000,1,0.000000,13.195600
+"Standard Class","Home Office","United States",Concord,"New Hampshire",3301,East,Technology,Accessories,371.970000,3,0.000000,66.954600
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,5.892000,4,0.700000,-4.124400
+"Second Class","Home Office","United States","New York City","New York",10024,East,"Office Supplies",Binders,68.472000,3,0.200000,23.109300
+"Second Class","Home Office","United States","New York City","New York",10024,East,Furniture,Chairs,1242.900000,5,0.100000,262.390000
+"Standard Class",Consumer,"United States",Springfield,Virginia,22153,South,"Office Supplies",Storage,30.840000,2,0.000000,8.326800
+"Same Day",Consumer,"United States","San Francisco",California,94109,West,"Office Supplies",Art,13.480000,4,0.000000,5.931200
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,Furniture,Furnishings,31.400000,5,0.000000,10.048000
+"Standard Class",Consumer,"United States",Rochester,"New York",14609,East,Furniture,Furnishings,17.460000,2,0.000000,5.936400
+"Second Class",Corporate,"United States","Los Angeles",California,90045,West,"Office Supplies",Binders,13.944000,3,0.200000,4.531800
+"Standard Class",Consumer,"United States","San Diego",California,92105,West,"Office Supplies",Storage,83.760000,12,0.000000,1.675200
+"Standard Class","Home Office","United States",Columbia,Maryland,21044,East,"Office Supplies",Binders,37.660000,7,0.000000,18.453400
+"Standard Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Paper,34.680000,6,0.000000,16.993200
+"Standard Class",Consumer,"United States","New Rochelle","New York",10801,East,Technology,Accessories,149.950000,5,0.000000,14.995000
+"Standard Class",Consumer,"United States","New Rochelle","New York",10801,East,"Office Supplies",Binders,51.312000,3,0.200000,18.600600
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,"Office Supplies",Paper,4.540000,1,0.000000,2.043000
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,"Office Supplies",Art,15.920000,4,0.000000,5.412800
+"First Class","Home Office","United States",Detroit,Michigan,48227,Central,Technology,Phones,543.920000,8,0.000000,135.980000
+"First Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Storage,155.820000,7,0.000000,42.071400
+"First Class",Corporate,"United States","San Francisco",California,94122,West,"Office Supplies",Binders,70.008000,3,0.200000,24.502800
+"Second Class",Consumer,"United States",Houston,Texas,77095,Central,"Office Supplies",Envelopes,15.648000,2,0.200000,5.085600
+"Standard Class",Consumer,"United States",Detroit,Michigan,48227,Central,"Office Supplies",Labels,103.600000,7,0.000000,51.800000
+"Second Class",Corporate,"United States",Auburn,"New York",13021,East,"Office Supplies",Paper,46.960000,8,0.000000,22.540800
+"First Class",Corporate,"United States",Springfield,Ohio,45503,East,"Office Supplies",Binders,8.904000,2,0.700000,-6.529600
+"First Class",Consumer,"United States",Garland,Texas,75043,Central,"Office Supplies",Labels,10.440000,5,0.200000,3.393000
+"First Class",Consumer,"United States",Garland,Texas,75043,Central,"Office Supplies",Binders,18.336000,4,0.800000,-32.088000
+"First Class",Consumer,"United States",Chicago,Illinois,60653,Central,Technology,Phones,323.976000,3,0.200000,20.248500
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Paper,20.040000,3,0.000000,9.619200
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Storage,64.960000,2,0.000000,2.598400
+"Standard Class",Consumer,"United States","Los Angeles",California,90032,West,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Furniture,Bookcases,323.136000,4,0.200000,12.117600
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Phones,90.930000,7,0.000000,2.727900
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Binders,52.776000,3,0.200000,19.791000
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,Technology,Phones,1199.800000,4,0.000000,323.946000
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,Technology,Accessories,1928.780000,7,0.000000,829.375400
+"Standard Class","Home Office","United States",Jackson,Michigan,49201,Central,"Office Supplies",Storage,352.380000,2,0.000000,81.047400
+"Standard Class","Home Office","United States",Norwich,Connecticut,6360,East,Furniture,Furnishings,22.200000,6,0.000000,9.102000
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,Furniture,Furnishings,46.940000,1,0.000000,19.245400
+"First Class",Corporate,"United States",Milwaukee,Wisconsin,53209,Central,Technology,Accessories,143.730000,9,0.000000,56.054700
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,Furniture,Tables,99.918000,2,0.300000,-18.556200
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,Furniture,Chairs,797.944000,4,0.300000,-56.996000
+"Standard Class",Corporate,"United States","San Antonio",Texas,78207,Central,"Office Supplies",Binders,8.568000,3,0.800000,-14.565600
+"Standard Class",Corporate,"United States",Dallas,Texas,75220,Central,"Office Supplies",Envelopes,149.352000,3,0.200000,50.406300
+"Standard Class",Corporate,"United States",Dallas,Texas,75220,Central,"Office Supplies",Storage,12.992000,1,0.200000,-0.812000
+"Standard Class",Consumer,"United States",Alexandria,Virginia,22304,South,"Office Supplies",Storage,24.560000,2,0.000000,6.876800
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Accessories,85.140000,3,0.000000,34.907400
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,Technology,Phones,21.990000,1,0.000000,10.555200
+"Standard Class",Consumer,"United States","New York City","New York",10009,East,"Office Supplies",Appliances,406.600000,5,0.000000,113.848000
+"Standard Class",Corporate,"United States","New York City","New York",10011,East,"Office Supplies",Binders,841.568000,2,0.200000,294.548800
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,"Office Supplies",Paper,15.552000,3,0.200000,5.443200
+"First Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Technology,Accessories,252.000000,5,0.200000,53.550000
+"Standard Class","Home Office","United States",Springfield,Virginia,22153,South,"Office Supplies",Art,46.200000,4,0.000000,12.936000
+"Standard Class","Home Office","United States",Springfield,Virginia,22153,South,"Office Supplies",Appliances,28.840000,2,0.000000,9.517200
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Art,14.592000,3,0.200000,2.553600
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Art,89.856000,3,0.200000,21.340800
+"First Class",Consumer,"United States",Toledo,Ohio,43615,East,"Office Supplies",Paper,13.872000,3,0.200000,5.028600
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19140,East,"Office Supplies",Paper,12.192000,3,0.200000,4.114800
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,45.056000,8,0.200000,15.206400
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Binders,29.718000,6,0.700000,-21.793200
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,15.552000,3,0.200000,5.443200
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Appliances,447.696000,2,0.200000,33.577200
+"First Class",Corporate,"United States",Farmington,"New Mexico",87401,West,Technology,Accessories,159.990000,1,0.000000,54.396600
+"Standard Class",Corporate,"United States",Riverside,California,92503,West,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"Standard Class",Corporate,"United States",Riverside,California,92503,West,"Office Supplies",Appliances,134.480000,4,0.000000,34.964800
+"First Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Paper,17.120000,2,0.000000,8.046400
+"Standard Class",Corporate,"United States",Torrance,California,90503,West,"Office Supplies",Binders,6.096000,2,0.200000,2.209800
+"Standard Class",Corporate,"United States",Torrance,California,90503,West,Furniture,Tables,1114.272000,4,0.200000,41.785200
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Paper,32.400000,5,0.000000,15.552000
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Storage,540.570000,3,0.000000,140.548200
+"Standard Class",Consumer,"United States",Seattle,Washington,98105,West,"Office Supplies",Binders,167.760000,5,0.200000,62.910000
+"First Class",Consumer,"United States",Mesa,Arizona,85204,West,Furniture,Tables,393.165000,3,0.500000,-204.445800
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Furnishings,516.488000,7,0.200000,-12.912200
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Furnishings,1007.232000,6,0.200000,75.542400
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,Furniture,Tables,2065.320000,12,0.400000,-619.596000
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,15.552000,3,0.200000,5.443200
+"Standard Class","Home Office","United States",Philadelphia,Pennsylvania,19120,East,"Office Supplies",Paper,25.344000,6,0.200000,7.920000
+"Standard Class",Consumer,"United States",Philadelphia,Pennsylvania,19143,East,Furniture,Furnishings,25.472000,4,0.200000,7.641600
+"Standard Class",Consumer,"United States","Round Rock",Texas,78664,Central,"Office Supplies",Art,27.168000,2,0.200000,2.716800
+"Standard Class",Consumer,"United States","Round Rock",Texas,78664,Central,Furniture,Bookcases,78.852800,2,0.320000,-11.596000
+"Standard Class",Consumer,"United States",Jackson,Mississippi,39212,South,"Office Supplies",Storage,173.800000,5,0.000000,43.450000
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,Technology,Phones,29.592000,1,0.200000,2.589300
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Binders,4.752000,2,0.700000,-3.168000
+"Second Class",Consumer,"United States",Phoenix,Arizona,85023,West,"Office Supplies",Paper,15.552000,3,0.200000,5.637600
+"Same Day",Consumer,"United States",Oceanside,California,92054,West,Furniture,Furnishings,204.600000,2,0.000000,53.196000
+"Standard Class",Corporate,"United States","San Francisco",California,94110,West,Furniture,Chairs,321.568000,2,0.200000,28.137200
+"Standard Class","Home Office","United States",Fayetteville,Arkansas,72701,South,"Office Supplies",Binders,6.240000,2,0.000000,3.057600
+"First Class",Corporate,"United States","San Francisco",California,94110,West,"Office Supplies",Envelopes,21.880000,2,0.000000,10.940000
+"Second Class",Consumer,"United States","Boca Raton",Florida,33433,South,"Office Supplies",Labels,4.608000,2,0.200000,1.670400
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Labels,9.820000,2,0.000000,4.811800
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Art,35.970000,3,0.000000,9.711900
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Paper,12.960000,2,0.000000,6.220800
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Paper,191.600000,4,0.000000,91.968000
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Labels,8.640000,3,0.000000,4.233600
+"First Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Storage,501.810000,3,0.000000,0.000000
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Furniture,Furnishings,127.104000,6,0.200000,28.598400
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,Technology,Phones,124.200000,3,0.400000,-31.050000
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Binders,18.588000,2,0.700000,-13.631200
+"Second Class",Consumer,"United States",Philadelphia,Pennsylvania,19134,East,"Office Supplies",Labels,30.072000,3,0.200000,10.149300
+"Second Class","Home Office","United States","New York City","New York",10011,East,Technology,Phones,160.930000,7,0.000000,3.218600
+"Second Class","Home Office","United States","New York City","New York",10011,East,"Office Supplies",Binders,75.792000,3,0.200000,25.579800
+"Standard Class",Consumer,"United States",Portland,Oregon,97206,West,"Office Supplies",Binders,1.080000,2,0.700000,-0.792000
+"First Class",Corporate,"United States",Detroit,Michigan,48205,Central,Technology,Machines,3059.982000,2,0.100000,679.996000
+"First Class",Consumer,"United States",Wilmington,"North Carolina",28403,South,"Office Supplies",Binders,3.282000,2,0.700000,-2.625600
+"First Class",Corporate,"United States",Columbus,Indiana,47201,Central,"Office Supplies",Paper,34.020000,3,0.000000,16.669800
+"Standard Class",Consumer,"United States","New York City","New York",10035,East,Furniture,Chairs,599.292000,6,0.100000,93.223200
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,"Office Supplies",Art,3.392000,1,0.200000,0.805600
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,Technology,Phones,559.984000,2,0.200000,55.998400
+"Second Class",Consumer,"United States",Louisville,Colorado,80027,West,Furniture,Chairs,603.920000,5,0.200000,75.490000
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,"Office Supplies",Labels,7.968000,2,0.200000,2.589600
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,"Office Supplies",Envelopes,27.968000,4,0.200000,9.439200
+"Standard Class","Home Office","United States",Pasadena,Texas,77506,Central,Technology,Machines,336.510000,3,0.400000,44.868000
+"Same Day",Consumer,"United States",Houston,Texas,77041,Central,"Office Supplies",Binders,1.112000,2,0.800000,-1.890400
+"Standard Class",Corporate,"United States",Auburn,"New York",13021,East,Furniture,Furnishings,520.050000,5,0.000000,72.807000
+"Standard Class",Corporate,"United States",Auburn,"New York",13021,East,"Office Supplies",Art,17.970000,3,0.000000,5.211300
+"Second Class","Home Office","United States",Jacksonville,Florida,32216,South,Furniture,Chairs,1166.920000,5,0.200000,131.278500
+"First Class",Consumer,"United States","New York City","New York",10024,East,"Office Supplies",Binders,14.624000,2,0.200000,5.484000
+"First Class",Consumer,"United States","San Jose",California,95123,West,"Office Supplies",Fasteners,10.230000,3,0.000000,4.910400
+"First Class",Consumer,"United States","San Jose",California,95123,West,"Office Supplies",Paper,154.900000,5,0.000000,69.705000
+"Standard Class",Corporate,"United States","Virginia Beach",Virginia,23464,South,"Office Supplies",Binders,2715.930000,7,0.000000,1276.487100
+"Standard Class",Corporate,"United States","Virginia Beach",Virginia,23464,South,Technology,Phones,617.970000,3,0.000000,173.031600
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Envelopes,10.670000,1,0.000000,4.908200
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,"Office Supplies",Storage,36.630000,3,0.000000,9.890100
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Furnishings,24.100000,5,0.000000,9.158000
+"Standard Class",Consumer,"United States",Henderson,Kentucky,42420,South,Furniture,Furnishings,33.110000,7,0.000000,12.912900
